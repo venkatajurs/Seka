@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+dist/
+*.log
+seka.db*
+data/
+*.db
+*.db-wal
+*.db-shm
+.vscode/
+.idea/
